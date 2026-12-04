@@ -3,7 +3,7 @@
     "call_to_action": true,
     "call_to_action_text": "",
     "map_as_image": false,
-    "map_type": "osm:standard",
+    "map_type": "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png",
     "slides": [
       {
         "date": "",
@@ -317,6 +317,7 @@
       }
     ],
     "language": "es",
-    "calculate_zoom": false
+    "calculate_zoom": false,
+    "map_subdomains": "abcd"
   }
 }
