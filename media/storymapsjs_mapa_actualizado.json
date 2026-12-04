@@ -3,7 +3,7 @@
     "call_to_action": true,
     "call_to_action_text": "",
     "map_as_image": false,
-    "map_type": "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png",
+    "map_type": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
     "slides": [
       {
         "date": "",
@@ -317,7 +317,6 @@
       }
     ],
     "language": "es",
-    "calculate_zoom": false,
-    "map_subdomains": "abcd"
+    "calculate_zoom": false
   }
 }
